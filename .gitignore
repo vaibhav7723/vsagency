@@ -1,0 +1,17 @@
+node_modules
+.next
+.venv
+.env*
+!.env.example
+__pycache__
+*.db
+*.tsbuildinfo
+*service-account*.json
+private/
+
+*.xlsx
+*.db-*
+*.pem
+*.key
+.DS_Store
+.pytest_cache/
